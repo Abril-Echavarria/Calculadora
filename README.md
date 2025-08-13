@@ -7,3 +7,6 @@ Calculadora interactiva hecha con HTML, CSS y JavaScript, basada en un diseño p
 - CSS3
 - JavaScript
 - Diseño UI en Figma
+
+## Para usarlo
+Entre a: https://abril-echavarria.github.io/Calculadora/
